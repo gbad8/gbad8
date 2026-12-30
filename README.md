@@ -1,32 +1,47 @@
-### Hi! I'm Guilherme. 👋
+<div align="center">
 
-I'm currently working in the legislative sector, where I develop web systems to support parliamentary activities. I have experience with the C# / .NET ecosystem, Python, building RESTful APIs and integrated systems. My background in development provides a deep understanding of the software lifecycle, which I now apply to containerization (Docker), Linux environment management, and building efficient deployment pipelines
+# Olá, eu sou Guilherme! 👋
 
----
+**Desenvolvedor de software** | **C# / .NET** | **Infraestrutura & DevOps**
 
-### 🛠️ Tech Stack
+Atuo no setor legislativo desenvolvendo sistemas web que apoiam atividades parlamentares.
 
-**Development**
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gbad8)
 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+</div>
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
+## 👨‍💻 Sobre mim
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
+- Desenvolvo aplicações web e APIs REST para sistemas institucionais.
+- Trabalho com C#, .NET, Python, PHP e seus principais frameworks.
+- Tenho interesse em Docker, Linux, automação de deploy e infraestrutura.
+- Busco criar soluções simples, confiáveis e fáceis de manter.
 
-**Database**
+## 🛠️ Tecnologias
 
-![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+### Desenvolvimento
 
-**Infra & Tools**
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Arch](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+### Dados e infraestrutura
 
----
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 📊 Estatísticas
+
+<div align="center">
+
+[![Guilherme's GitHub stats](https://github-readme-stats.vercel.app/api?username=gbad8&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true)](https://github.com/gbad8)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gbad8&layout=compact&theme=transparent&hide_border=true)](https://github.com/gbad8)
+
+</div>
